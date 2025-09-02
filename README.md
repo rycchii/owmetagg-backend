@@ -5,6 +5,16 @@ This repository contains the backend service for owmeta.gg, a website dedicated 
 ## Table of Contents
 - [Changelog](#changelog)
   - [August 2025](#august-2025)
+  - 
+## Current Production Architecture (09/01/2025)
+![owmetaggarch09-01-2025](https://github.com/user-attachments/assets/13b26448-e717-46ef-8265-ceab64a6f902)
+## Data Flow
+1. Player data is fetched by 'OverFastService.java'
+2. Player data is published to RabbitMQ
+3. 'PlayerProcessingService' listens for new messages from 'RabbitService', processes batches
+4. Frontend requests data through REST endpoints
+5. Controllers retrieve and format the data for presentation
+
 
 ## Changelog
 
