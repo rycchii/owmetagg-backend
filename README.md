@@ -3,6 +3,8 @@
 This repository contains the backend service for owmeta.gg, a website dedicated to collecting, analyzing, and displaying Overwatch 2 player statistics. 
 
 ## Table of Contents
+- [Architecture](#Current Production Architecture)
+- [Data Flow](#Data Flow)
 - [Changelog](#changelog)
   - [August 2025](#august-2025)
   - 
